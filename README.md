@@ -20,7 +20,7 @@ Sistema de gerenciamento de biblioteca desenvolvido em **Java**, aplicando conce
 
 Conceitos aplicados: herança, classes abstratas, polimorfismo, encapsulamento, interfaces (Strategy), exceções customizadas, enums e composição.
 
-### Trabalho OO - Sistema de Cafeteria
+### Sistema Cafeteria Java
 Projeto desenvolvido em dupla, em **Java**, como exercício de fixação de **Orientação a Objetos**, modelando o funcionamento de uma cafeteria.
 
 ---
