@@ -119,6 +119,11 @@ Tenho interesse em **backend**, **DevOps**, **banco de dados**, **ciberseguranç
   <img src="https://streak-stats.demolab.com?user=AlvaroBento12&hide_border=true&background=0B1D3A&ring=E63946&fire=E63946&currStreakNum=F1F4F9&sideNums=F1F4F9&currStreakLabel=E63946&sideLabels=D6DCE8&dates=8EA1C4&stroke=1E3A66&locale=pt_BR" alt="Streak" />
 </p>
 
+<!-- Commits por ano: a cada ano novo, copie a última linha <img> e troque o ano nos dois lugares -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroBento12&commits_year=2026&hide=stars,prs,issues,contribs&hide_rank=true&show_icons=true&hide_border=true&bg_color=0B1D3A&title_color=E63946&icon_color=E63946&text_color=D6DCE8&custom_title=2026&locale=pt-br" alt="Commits em 2026" />
+</p>
+
 <p align="center">
   <img width="100%" src="https://activity-graph.vercel.app/graph?username=AlvaroBento12&hide_border=true&area=true&bg_color=0B1D3A&color=D6DCE8&line=E63946&point=F1F4F9&area_color=E63946&title_color=E63946&custom_title=Atividade%20nos%20%C3%BAltimos%2031%20dias" alt="Activity Graph" />
 </p>
@@ -153,3 +158,5 @@ Tenho interesse em **backend**, **DevOps**, **banco de dados**, **ciberseguranç
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:14284B,100:0B1D3A&height=90&section=footer&text=obrigado%20pela%20visita&fontSize=16&fontColor=E63946&fontAlignY=55" alt="Rodapé" />
 </p>
+
+
