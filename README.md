@@ -24,7 +24,7 @@ Sou o **Álvaro Bento Moura da Silva**, estudante de **Engenharia de Software na
 
 No **Bandejão**, projeto do meu grupo em Métodos de Desenvolvimento de Software, fiz parte de uma equipe de 6 pessoas trabalhando em sprints de **Scrum**. Participei da engenharia de requisitos e da modelagem da arquitetura com **C4**, e no código trabalhei principalmente no **backend com Django REST Framework** e na **infraestrutura**: o leitor que extrai o cardápio do PDF do RU, a previsão de pico da fila, o ranking da gamificação, o `docker-compose` de produção com Caddy e MySQL e o **deploy automático** com GitHub Actions. Escrevo os testes antes do código e registro as decisões em ADRs.
 
-Antes disso, a base veio de **Java e Orientação a Objetos**, com projetos como a Arcane Library e a Cafeteria Byte & Brew.
+Antes disso, a base veio de **Java e Orientação a Objetos**, com projetos como a Arcane Library.
 
 Tenho interesse em **backend**, **DevOps**, **banco de dados**, **cibersegurança** e na **área de dados**.
 
@@ -62,6 +62,12 @@ Tenho interesse em **backend**, **DevOps**, **banco de dados**, **ciberseguranç
 <!-- ═══════════════════════ PROJETOS ═══════════════════════ -->
 <h2><img src="https://img.shields.io/badge/-%20-E63946?style=flat-square" height="18" />&nbsp; Projetos</h2>
 
+<p align="center">
+  <a href="https://github.com/unb-mds/2026-2-Bandejao-UnB">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=unb-mds&repo=2026-2-Bandejao-UnB&hide_border=true&bg_color=0B1D3A&title_color=E63946&icon_color=E63946&text_color=D6DCE8&show_owner=true&description_lines_count=2&locale=pt-br" alt="Repositório do Bandejão UnB" />
+  </a>
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -87,21 +93,13 @@ Tenho interesse em **backend**, **DevOps**, **banco de dados**, **ciberseguranç
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>📚 <a href="https://github.com/AlvaroBento12/Arcane-Library">Arcane Library</a></h3>
       <p>Sistema de gerenciamento de biblioteca em Java: leitores, livros e mangás, empréstimos com controle de estoque, multa por atraso e pontos para leitores Premium estenderem o prazo. A política de multa usa o padrão Strategy.</p>
       <p>
         <img src="https://img.shields.io/badge/Java-0B1D3A?style=flat-square&logo=openjdk&logoColor=E63946" />
         <img src="https://img.shields.io/badge/POO-0B1D3A?style=flat-square" />
         <img src="https://img.shields.io/badge/Strategy-0B1D3A?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>☕ <a href="https://github.com/AlvaroBento12/Sistema-Cafeteria-Java">Cafeteria Byte &amp; Brew</a></h3>
-      <p>Sistema de uma cafeteria temática feito em dupla na disciplina de Orientação a Objetos: pedidos, controle de estoque, clientes VIP que pagam com XP e promoções no padrão Strategy.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-0B1D3A?style=flat-square&logo=openjdk&logoColor=E63946" />
-        <img src="https://img.shields.io/badge/POO-0B1D3A?style=flat-square" />
       </p>
     </td>
   </tr>
