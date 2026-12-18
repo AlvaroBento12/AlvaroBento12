@@ -1,0 +1,32 @@
+name: Snake das contribuições
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia, à meia-noite de Brasília
+  workflow_dispatch:       # permite rodar na mão pela aba Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gera os SVGs da cobrinha
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#E63946&color_dots=#EEF1F6,#C3CDE0,#8EA1C4,#4A6491,#14284B
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#E63946&color_dots=#0F1B30,#1E3A66,#2F5594,#5E7FB8,#A9BCE0&color_background=#0B1D3A
+
+      - name: Publica na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
