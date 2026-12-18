@@ -121,7 +121,7 @@ Tenho interesse em **backend**, **DevOps**, **banco de dados**, **ciberseguranç
 
 <!-- Commits por ano: a cada ano novo, copie a última linha <img> e troque o ano nos dois lugares -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroBento12&commits_year=2026&hide=stars,prs,issues,contribs&hide_rank=true&show_icons=true&hide_border=true&bg_color=0B1D3A&title_color=E63946&icon_color=E63946&text_color=D6DCE8&custom_title=2026&locale=pt-br" alt="Commits em 2026" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AlvaroBento12&commits_year=2026&hide=stars,prs,issues,contribs&hide_rank=true&show_icons=true&hide_border=true&bg_color=0B1D3A&title_color=E63946&icon_color=E63946&text_color=D6DCE8&custom_title=2026&card_width=360&locale=pt-br" alt="Commits em 2026" />
 </p>
 
 <p align="center">
