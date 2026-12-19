@@ -20,7 +20,7 @@
 <!-- ═══════════════════════ SOBRE MIM ═══════════════════════ -->
 <h2><img src="https://img.shields.io/badge/-%20-E63946?style=flat-square" height="18" />&nbsp; Sobre mim</h2>
 
-Sou o **Álvaro Bento Moura da Silva**, estudante de **Engenharia de Software na Universidade de Brasília (UnB), Câmpus Gama**, no 5º semestre. Moro em Brasília-DF.
+Sou o **Álvaro Bento Moura da Silva**, estudante de **Engenharia de Software na Universidade de Brasília (UnB), Campus Gama**, no 5º semestre. Moro em Brasília-DF.
 
 No **Bandejão**, projeto do meu grupo em Métodos de Desenvolvimento de Software, fiz parte de uma equipe de 6 pessoas trabalhando em sprints de **Scrum**. Participei da engenharia de requisitos e da modelagem da arquitetura com **C4**, e no código trabalhei principalmente no **backend com Django REST Framework** e na **infraestrutura**: o leitor que extrai o cardápio do PDF do RU, a previsão de pico da fila, o ranking da gamificação, o `docker-compose` de produção com Caddy e MySQL e o **deploy automático** com GitHub Actions. Escrevo os testes antes do código e registro as decisões em ADRs.
 
