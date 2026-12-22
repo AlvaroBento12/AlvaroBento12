@@ -5,8 +5,7 @@
 
 <!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=E63946&center=true&vCenter=true&width=560&lines=backend+com+Python+e+Django;em+busca+de+est%C3%A1gio;Java+e+Orienta%C3%A7%C3%A3o+a+Objetos;Docker%2C+CI%2FCD+e+deploy+automatizado;estudante+de+Engenharia+de+Software+na+UnB" alt="Typing animation" />
-</p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=E63946&center=true&vCenter=true&width=560&lines=backend+com+Python+e+Django;Java+e+Orienta%C3%A7%C3%A3o+a+Objetos;Docker%2C+CI%2FCD+e+deploy+automatizado;estudante+de+Engenharia+de+Software+na+UnB" alt="Typing animation" /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alvaro-bento/">
